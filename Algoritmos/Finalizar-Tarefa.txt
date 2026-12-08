@@ -1,0 +1,13 @@
+Algoritmo "Finalizar-Tarefa"
+
+var
+    nometarefa: caracter
+inicio
+    Escreva ("Escreva o nome da tarefa: ")
+    Leia (nometarefa)
+    SE o nometarefa existir ENTAO
+    Escreva "Tarefa concluida com sucesso"
+    SENAO 
+        Escreva "ERRO: Tarefa nao encontrada"
+    FIMSE
+FIMALGORITMO

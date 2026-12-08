@@ -1,0 +1,15 @@
+Algoritmo "Adicionar-Tarefa"
+
+var
+    nometarefa: caracter
+inicio
+    Escreva ("Escreva o nome da tarefa: ")
+    Leia (nometarefa)
+    SE o nometarefa estiver vazio ENTAO
+    Escreva "Erro: Insira o nome da tarefa"
+    SENAO 
+        Adicionar nometarefa a lista
+        Escreva: "Tarefa incluida com sucesso"
+    FIMSE
+FIMALGORITMO
+
